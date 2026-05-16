@@ -1,12 +1,12 @@
 # AI Hospital Assistant Wiki
 
-Welcome to the **AI Hospital Assistant** wiki — an end‑to‑end AI‑assisted healthcare platform that includes:
+Welcome to **AI Hospital Assistant** — an end‑to‑end AI‑assisted healthcare platform that includes:
 
-- **Hospital UI** for clinicians and staff
-- **Company Portal UI** for administrative users
-- **Backend API (FastAPI)** with AI/NLP features and FHIR integration
+- **Hospital UI** for clinicians and staff  
+- **Company Portal UI** for administrative users  
+- **FastAPI Backend** with NLP + FHIR integration  
 
-This repository is a **multi‑service system** with **Docker‑first** workflows.
+This wiki is for **users and developers** and covers setup, architecture, workflows, and key modules.
 
 ## Quick Links
 - Getting Started
