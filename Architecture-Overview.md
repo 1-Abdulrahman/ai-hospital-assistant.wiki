@@ -12,7 +12,7 @@ ai-hospital-assistant/
 └── README.md
 ```
 
-## Services
+## Core Services
 
 - **Backend API**: FastAPI app (company/backend)
 - **Hospital UI**: Vite + React app (hospital/ui)
