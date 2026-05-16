@@ -35,12 +35,17 @@ Otherwise, a clarification prompt is returned with quick replies.
 
 ---
 
-## Model Artifacts
+## Artifacts
+Loaded from:
+```
+app/assets/nlp_models/distilbert-specialty
+```
+
+Includes:
 - `label_to_id.json`
 - `labels.json`
 - `thresholds.json`
 - `model_version.txt`
-- `metrics.json`
 
 ---
 
