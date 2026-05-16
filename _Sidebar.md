@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
 * [Architecture Overview](Architecture-Overview)
-* [Services & Docker](Services-and-Docker)
+* [Services & Docker](Services-&-Docker)
 
 * [Backend](Backend-FastAPI)
   * [Environment Variables](Environment-Variables)
