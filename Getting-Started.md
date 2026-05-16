@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide follows the repo’s Docker‑first workflow.
 
 ## Prerequisites
