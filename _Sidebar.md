@@ -3,7 +3,7 @@
 * [Architecture Overview](Architecture-Overview)
 * [Services & Docker](Services-&-Docker)
 
-* [Backend](Backend-FastAPI)
+* [Backend](Backend-(FastAPI))
   * [Environment Variables](Environment-Variables)
   * [Authentication & Security](Authentication-&-Security)
   * [API Overview](API-Overview)
