@@ -5,7 +5,7 @@
 
 * [Backend](Backend-FastAPI)
   * [Environment Variables](Environment-Variables)
-  * [Authentication & Security](Authentication-and-Security)
+  * [Authentication & Security](Authentication-&-Security)
   * [API Overview](API-Overview)
   * [Database Model Guide](Database-Model-Guide)
 
@@ -15,4 +15,4 @@
 * [Hospital UI](Hospital-UI)
 * [Company Portal UI](Company-Portal-UI)
 
-* [Developer Workflow & Scripts](Developer-Workflow-and-Scripts)
+* [Developer Workflow & Scripts](Developer-Workflow-&-Scripts)
