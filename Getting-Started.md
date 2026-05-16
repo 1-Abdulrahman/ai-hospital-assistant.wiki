@@ -6,6 +6,17 @@ This guide follows the repo’s Docker‑first workflow.
 - Python 3.13
 - Node.js 18+ (only if running UI locally outside Docker)
 
+## Large Model Files
+
+This repository uses Git LFS to store large NLP model files.
+
+Before cloning or pulling the repository, install Git LFS:
+
+```bash
+sudo apt update
+sudo apt install git-lfs -y
+git lfs install
+```
 ---
 
 ## Quick Start (Docker)
