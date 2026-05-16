@@ -8,18 +8,6 @@ Welcome to **AI Hospital Assistant** — an end‑to‑end AI‑assisted healthc
 
 This wiki is for **users and developers** and covers setup, architecture, workflows, and key modules.
 
-## Quick Links
-- Getting Started
-- Architecture Overview
-- Services & Ports
-- Environment Variables
-- Backend (FastAPI)
-- Hospital UI
-- Company Portal UI
-- Developer Workflow & Scripts
-
----
-
 ## System Components (High Level)
 
 - **Backend API** (FastAPI) with authentication, scheduling, chat, and integrations
